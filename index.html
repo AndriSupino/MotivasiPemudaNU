@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khidmah Pemuda NU - Sahabat Andri Supino</title>
+    <style>
+        :root {
+            --primary-green: #0A3C23;
+            --accent-gold: #D4AF37;
+            --bg-cream: #F9F6F0;
+            --text-dark: #1F2937;
+            --text-light: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Banner Utama */
+        header {
+            background: linear-gradient(135deg, var(--primary-green) 0%, #125432 100%);
+            color: var(--text-light);
+            text-align: center;
+            padding: 5rem 1rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .badge-andri {
+            background-color: rgba(212, 175, 55, 0.2);
+            color: var(--accent-gold);
+            border: 1px solid var(--accent-gold);
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        /* Konten Utama */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+            color: var(--primary-green);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-gold);
+            margin: 0.5rem auto 0;
+        }
+
+        /* Grid Himbauan */
+        .grid-himbauan {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .card {
+            background: var(--text-light);
+            padding: 2rem;
+            border-radius: 12px;
+            border-top: 4px solid var(--primary-green);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--primary-green);
+            margin-bottom: 0.8rem;
+        }
+
+        /* Ruang Motivasi / Quote */
+        .quote-section {
+            background-color: var(--primary-green);
+            color: var(--text-light);
+            padding: 3rem 2rem;
+            border-radius: 16px;
+            text-align: center;
+            margin-bottom: 4rem;
+            box-shadow: 0 10px 20px rgba(10, 60, 35, 0.15);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .quote-text {
+            font-size: 1.4rem;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .quote-author {
+            color: var(--accent-gold);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            background-color: #062616;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+            border-top: 2px solid var(--accent-gold);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Banner -->
+    <header>
+        <div class="badge-andri">Sahabat Andri Supino</div>
+        <h1>KHIDMAH PEMUDA NU</h1>
+        <p>Panduan, Inspirasi & Rencana Strategis Penggerak Organisasi dalam Merawat Tradisi dan Menjawab Tantangan Zaman</p>
+    </header>
+
+    <div class="container">
+        <!-- Bagian Himbauan -->
+        <section>
+            <h2 class="section-title">Trilogi Khidmah Kader</h2>
+            <div class="grid-himbauan">
+                <div class="card">
+                    <h3>1. Merawat Fikrah</h3>
+                    <p>Menjaga pola pikir keislaman yang tawasuth (moderat), tawazun (seimbang), i'tidal (tegak lurus), dan tasamuh (toleran) di tengah gempuran ideologi ekstrem.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Memantapkan Amaliyah</h3>
+                    <p>Menghidupkan dan melestarikan tradisi ibadah serta amalan para ulama salafusshalih sebagai benteng spiritual pemuda nahdliyin.</p>
+                </div>
+                <div class="card">
+                    <h3>3. Menggerakkan Harakah</h3>
+                    <p>Bergerak secara solid, terorganisir, dan satu komando dalam mengawal keputusan ulama demi kemaslahatan umat dan bangsa.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Pidato Motivasi Andri Supino -->
+        <section style="background: #ffffff; padding: 2.5rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); margin-bottom: 4rem; border-left: 5px solid #D4AF37;">
+            <h3 style="color: #0A3C23; margin-bottom: 1.5rem; font-size: 1.6rem; letter-spacing: 0.5px; position: relative;">
+                Orasi Pergerakan: Sahabat Andri Supino
+            </h3>
+            <div style="font-size: 1.1rem; color: #374151; font-style: normal; line-height: 1.8; text-align: justify;">
+                <p style="margin-bottom: 1rem; text-indent: 2rem;">
+                    "Rekan-rekan perjuangan sekalian, kader pemuda NU bukan sekadar nama dalam papan struktur organisasi. Kita adalah kelanjutan dari laku khidmah para ulama. Di pundak kitalah, masa depan benteng ahlussunnah wal jama'ah dan keutuhan bangsa ini ditaruhkan!"
+                </p>
+                <p style="margin-bottom: 1rem; text-indent: 2rem;">
+                    "Hari ini, tantangan zaman menuntut kita untuk tidak hanya terampil di mimbar, tetapi juga harus cakap dalam menguasai peradaban digital dan kemandirian ekonomi. Jangan pernah surut dalam berkhidmat. Ingatlah, lelahnya kita dalam berorganisasi hari ini akan menjadi saksi sejarah yang kelak akan kita pertanggungjawabkan di hadapan hadratussyaikh."
+                </p>
+                <p style="font-weight: bold; color: #0A3C23; margin-top: 1.5rem; text-align: right;">
+                    — Disampaikan dalam Amanat Kader Penggerak Pemuda.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Bagian Motivasi/Quote -->
+        <section class="quote-section">
+            <p class="quote-text">"Siapa yang mau mengurus NU, aku anggap ia santriku. Siapa yang menjadi santriku, aku doakan husnul khatimah beserta anak cucunya."</p>
+            <p class="quote-author">— Hadratusussyaikh KH. Hasyim Asy'ari</p>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Dipersembahkan oleh Sahabat Andri Supino. Dibuat dengan Khidmah.</p>
+    </footer>
+
+</body>
+</html>
